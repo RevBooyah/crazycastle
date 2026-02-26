@@ -588,5 +588,145 @@
     "left_effect":  { "gold": 15, "knights": 0, "peasants": 15, "influence": 15 },
     "left_alt":     { "gold": -20, "knights": -15, "peasants": -10, "influence": -10 },
     "right_effect": { "gold": 0, "knights": 0, "peasants": 5, "influence": 0 }
+  },
+
+  {
+    "id": "village_fire",
+    "character": "🔥 The Village Elder",
+    "description": "A fire has broken out in the lower village. Half the homes are ablaze. People are fleeing into the fields with whatever they could carry. The well is dry.",
+    "left_text": "Send the knights",
+    "right_text": "Let it burn out",
+    "left_effect":  { "gold": -5, "knights": -10, "peasants": 15, "influence": 5 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": -20, "influence": -15 }
+  },
+
+  {
+    "character": "🕵️ The Shadow Court Envoy",
+    "description": "A hooded figure arrives at midnight. A secret council has been watching your family for generations. They offer their backing — for a price that will only be named later.",
+    "left_text": "Accept their backing",
+    "right_text": "Send them away",
+    "left_effect":  { "gold": -15, "knights": 0, "peasants": -5, "influence": 20 },
+    "right_effect": { "gold": 0, "knights": 5, "peasants": 5, "influence": -10 },
+    "unlock_conds": [{ "type": "min_lord", "value": 3 }]
+  },
+
+  {
+    "character": "🐉 The Dragon's Emissary",
+    "description": "Word of your staggering wealth has reached a dragon in the northern peaks. She sends a single scale as a warning. The emissary smells strongly of smoke and appears nervous.",
+    "left_text": "Offer tribute",
+    "right_text": "Refuse and fortify",
+    "left_effect":  { "gold": -25, "knights": 0, "peasants": 5, "influence": 10 },
+    "right_effect": { "gold": 0, "knights": -15, "peasants": -10, "influence": -5 },
+    "unlock_conds": [{ "type": "stat_above", "stat": "gold", "value": 80 }]
+  },
+
+  {
+    "character": "☠️ The Royal Physician",
+    "description": "The few peasants who remain are falling ill. A strange coughing sickness spreads through what is left of the village. The physician needs gold for medicine and begs your urgency.",
+    "left_text": "Fund the treatments",
+    "right_text": "Quarantine and pray",
+    "left_effect":  { "gold": -20, "knights": 0, "peasants": 20, "influence": 10 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": -15, "influence": -10 },
+    "unlock_conds": [{ "type": "stat_below", "stat": "peasants", "value": 25 }]
+  },
+
+  {
+    "character": "⚔️ The Council of Veterans",
+    "description": "Greybearded knights who served three lords now approach. They have seen empires rise and crumble and claim to know where every hidden weakness in the castle wall lies.",
+    "left_text": "Hear them out",
+    "right_text": "Dismiss them politely",
+    "left_effect":  { "gold": -5, "knights": 15, "peasants": 0, "influence": 10 },
+    "right_effect": { "gold": 0, "knights": 5, "peasants": 5, "influence": -5 },
+    "unlock_conds": [{ "type": "min_dyn_turns", "value": 50 }]
+  },
+
+  {
+    "character": "✨ Sister Meredith of the Ashes",
+    "description": "A holy woman emerged from the ruins of the village fire. The surviving peasants call her a saint. She asks only that you rebuild one chapel and grant her people a plot of land.",
+    "left_text": "Grant land and chapel",
+    "right_text": "Words only",
+    "left_effect":  { "gold": -10, "knights": -5, "peasants": 20, "influence": 15 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": 5, "influence": -10 },
+    "unlock_conds": [{ "type": "after_card", "id": "village_fire" }]
+  },
+
+  {
+    "id": "royal_wedding",
+    "character": "💍 Lord Pemberton the Elder",
+    "description": "A noble from the north proposes a marriage alliance. His daughter for your eldest son. The joining of houses would be celebrated across three kingdoms, he promises.",
+    "left_text": "Accept the union",
+    "right_text": "Politely decline",
+    "left_effect":  { "gold": -10, "knights": 0, "peasants": 5, "influence": 15 },
+    "right_effect": { "gold": 5, "knights": 5, "peasants": 0, "influence": -10 },
+    "next_card_id": "wedding_feast",
+    "chain_part": 1,
+    "chain_total": 3
+  },
+
+  {
+    "id": "wedding_feast",
+    "character": "🍖 The Royal Steward",
+    "description": "The feast has drawn nobles from every corner of the realm. The wine flows. An argument breaks out between two minor lords near the roast boar. It is getting very loud.",
+    "left_text": "Intervene firmly",
+    "right_text": "Let them sort it",
+    "left_effect":  { "gold": -5, "knights": 5, "peasants": 0, "influence": 10 },
+    "right_effect": { "gold": 5, "knights": -5, "peasants": 0, "influence": -10 },
+    "next_card_id": "morning_after",
+    "chain_part": 2,
+    "chain_total": 3,
+    "chain_only": true
+  },
+
+  {
+    "id": "morning_after",
+    "character": "🌅 The Royal Chamberlain",
+    "description": "The castle smells of old wine and regret. Three nobles are asleep in the courtyard. Two are missing. The bride says the groom insulted her father's beard during the vows.",
+    "left_text": "Smooth it over with gold",
+    "right_text": "Let them stew",
+    "left_effect":  { "gold": -15, "knights": 0, "peasants": 5, "influence": 10 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": -5, "influence": -15 },
+    "chain_part": 3,
+    "chain_total": 3,
+    "chain_only": true
+  },
+
+  {
+    "id": "border_skirmish",
+    "character": "🗡️ The Border Warden",
+    "description": "Enemy scouts were spotted near the eastern pass. A small skirmish left three of our men wounded. The warden says it may just be a raid. His expression says otherwise.",
+    "left_text": "Reinforce the border",
+    "right_text": "Wait and watch",
+    "left_effect":  { "gold": -10, "knights": -10, "peasants": 0, "influence": 5 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": -5, "influence": -10 },
+    "next_card_id": "siege_begins",
+    "chain_part": 1,
+    "chain_total": 3
+  },
+
+  {
+    "id": "siege_begins",
+    "character": "🏹 The Captain of the Wall",
+    "description": "It was not a raid. A full army surrounds the eastern wall. The captain says supplies will last three weeks if rationed. The enemy has sent no terms and built a lot of ladders.",
+    "left_text": "Ration and defend",
+    "right_text": "Send a champion",
+    "left_effect":  { "gold": -15, "knights": -15, "peasants": -10, "influence": 0 },
+    "right_effect": { "gold": 0, "knights": -5, "peasants": 5, "influence": 10 },
+    "next_card_id": "siege_breaks",
+    "chain_part": 2,
+    "chain_total": 3,
+    "chain_only": true
+  },
+
+  {
+    "id": "siege_breaks",
+    "character": "🎺 The Herald of Victory",
+    "description": "The enemy has withdrawn. Whether from fear, boredom, or bad supplies is unclear. The siege is over. Your surviving knights limp back to the courtyard, heads held high.",
+    "left_text": "Celebrate and feast",
+    "right_text": "Strengthen the walls",
+    "left_effect":  { "gold": -10, "knights": 5, "peasants": 15, "influence": 15 },
+    "right_effect": { "gold": -20, "knights": 15, "peasants": -5, "influence": 5 },
+    "chain_part": 3,
+    "chain_total": 3,
+    "chain_only": true
   }
 ]

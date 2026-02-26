@@ -96,6 +96,10 @@ func renderCard(card Card) string {
 	var lines []string
 	lines = append(lines, cardTop())
 	lines = append(lines, cardLine(card.Character))
+	if card.ChainPart > 0 {
+		indicator := fmt.Sprintf("📖 Part %d of %d", card.ChainPart, card.ChainTotal)
+		lines = append(lines, cardLine(subtleStyle.Render(indicator)))
+	}
 	lines = append(lines, cardEmpty())
 	for _, wl := range wordWrap(card.Description, 50) {
 		lines = append(lines, cardLine(wl))
