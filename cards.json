@@ -1,0 +1,592 @@
+[
+  {
+    "character": "🧙 The Royal Treasurer",
+    "description": "My Lord, the mines are running dry. Shall we tax the peasants more heavily to fill the coffers?",
+    "left_text": "Raise taxes",
+    "right_text": "Leave them be",
+    "left_effect":  { "gold": 15, "knights": 0, "peasants": -10, "influence": -5 },
+    "right_effect": { "gold": -5, "knights": 0, "peasants": 5, "influence": 0 }
+  },
+  {
+    "character": "🤡 The Court Jester",
+    "description": "My Lord! A traveling merchant offers to buy our finest tapestries for a handsome sum!",
+    "left_text": "Sell them",
+    "right_text": "Keep them",
+    "left_effect":  { "gold": 10, "knights": 0, "peasants": 0, "influence": -5 },
+    "right_effect": { "gold": -3, "knights": 0, "peasants": 0, "influence": 5 }
+  },
+  {
+    "character": "👨‍🌾 The Head Farmer",
+    "description": "The harvest was bountiful this year, m'lord! Shall we sell the surplus at market or store it for winter?",
+    "left_text": "Sell at market",
+    "right_text": "Store for winter",
+    "left_effect":  { "gold": 10, "knights": 0, "peasants": -5, "influence": 0 },
+    "right_effect": { "gold": -3, "knights": 0, "peasants": 10, "influence": 0 }
+  },
+  {
+    "character": "💰 A Shady Merchant",
+    "description": "Psst... I can double your gold in a fortnight. All I need is a small investment and no questions asked.",
+    "left_text": "Invest with him",
+    "right_text": "Refuse the offer",
+    "left_effect":  { "gold": -10, "knights": 0, "peasants": 0, "influence": -5 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": 0, "influence": 5 }
+  },
+  {
+    "character": "⚔️ The Knight Commander",
+    "description": "Sire, bandits have been spotted near the eastern road. Shall I send a patrol?",
+    "left_text": "Send the patrol",
+    "right_text": "Ignore the reports",
+    "left_effect":  { "gold": -5, "knights": -5, "peasants": 5, "influence": 5 },
+    "right_effect": { "gold": 5, "knights": 0, "peasants": -10, "influence": 0 }
+  },
+  {
+    "character": "⚔️ The Knight Commander",
+    "description": "A neighboring lord challenges you to a tournament! Winning would bring great glory.",
+    "left_text": "Accept the challenge",
+    "right_text": "Decline politely",
+    "left_effect":  { "gold": -10, "knights": 5, "peasants": 0, "influence": 10 },
+    "right_effect": { "gold": 0, "knights": -5, "peasants": 0, "influence": -5 }
+  },
+  {
+    "character": "🏰 The Castle Blacksmith",
+    "description": "My Lord, the knights' armor is rusting. New equipment would cost a fortune but keep them battle-ready.",
+    "left_text": "Forge new armor",
+    "right_text": "Make do with repairs",
+    "left_effect":  { "gold": -15, "knights": 10, "peasants": 0, "influence": 0 },
+    "right_effect": { "gold": -3, "knights": -5, "peasants": 0, "influence": 0 }
+  },
+  {
+    "character": "🐉 A Frightened Scout",
+    "description": "DRAGON! There's a dragon in the mountains! Shall we send knights or hope it leaves on its own?",
+    "left_text": "Send the knights!",
+    "right_text": "Wait and see",
+    "left_effect":  { "gold": 0, "knights": -10, "peasants": 5, "influence": 15 },
+    "right_effect": { "gold": 0, "knights": 5, "peasants": -10, "influence": -5 }
+  },
+  {
+    "character": "👩 A Village Elder",
+    "description": "My Lord, the village well has run dry. The people beg for help digging a new one.",
+    "left_text": "Fund the well",
+    "right_text": "They can dig it themselves",
+    "left_effect":  { "gold": -10, "knights": 0, "peasants": 15, "influence": 5 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": -10, "influence": -5 }
+  },
+  {
+    "character": "🎭 The Castle Bard",
+    "description": "Shall I organize a grand festival for the common folk? It would lift spirits tremendously!",
+    "left_text": "Throw the festival",
+    "right_text": "We can't afford frivolity",
+    "left_effect":  { "gold": -10, "knights": -5, "peasants": 15, "influence": 5 },
+    "right_effect": { "gold": 5, "knights": 0, "peasants": -5, "influence": 0 }
+  },
+  {
+    "character": "🤒 The Castle Healer",
+    "description": "A plague spreads through the lower village. We must act quickly or it will reach the castle walls!",
+    "left_text": "Quarantine and treat them",
+    "right_text": "Seal the castle gates",
+    "left_effect":  { "gold": -15, "knights": 0, "peasants": 5, "influence": 10 },
+    "right_effect": { "gold": 0, "knights": 5, "peasants": -20, "influence": -10 }
+  },
+  {
+    "character": "👶 The Orphanage Keeper",
+    "description": "The orphanage overflows, my Lord. Might we expand it with castle funds?",
+    "left_text": "Expand the orphanage",
+    "right_text": "No room in the budget",
+    "left_effect":  { "gold": -10, "knights": 0, "peasants": 10, "influence": 10 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": -5, "influence": -10 }
+  },
+  {
+    "character": "📜 The Royal Advisor",
+    "description": "The neighboring kingdom proposes an alliance. It would mean sharing our trade routes.",
+    "left_text": "Accept the alliance",
+    "right_text": "Reject the offer",
+    "left_effect":  { "gold": -5, "knights": 5, "peasants": 0, "influence": 15 },
+    "right_effect": { "gold": 5, "knights": -5, "peasants": 0, "influence": -10 }
+  },
+  {
+    "character": "⛪ The High Priest",
+    "description": "My Lord, the church requests a generous donation. Your piety would inspire the masses.",
+    "left_text": "Make a donation",
+    "right_text": "The castle needs the gold more",
+    "left_effect":  { "gold": -10, "knights": 0, "peasants": 5, "influence": 10 },
+    "right_effect": { "gold": 5, "knights": 0, "peasants": -5, "influence": -10 }
+  },
+  {
+    "character": "🗡️ An Assassin in the Shadows",
+    "description": "For a price, I can... remove... your rival lord. No one would ever know.",
+    "left_text": "Do it",
+    "right_text": "Get out of my castle!",
+    "left_effect":  { "gold": -15, "knights": 5, "peasants": -10, "influence": 10 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": 5, "influence": 5 }
+  },
+  {
+    "character": "📯 A Herald from the Capital",
+    "description": "The King invites you to court! Attending would cost gold but could raise your standing immensely.",
+    "left_text": "Attend court",
+    "right_text": "Send regrets",
+    "left_effect":  { "gold": -10, "knights": -5, "peasants": 0, "influence": 15 },
+    "right_effect": { "gold": 5, "knights": 0, "peasants": 0, "influence": -10 }
+  },
+  {
+    "character": "🧙‍♂️ A Wandering Wizard",
+    "description": "I offer you a mysterious potion. It could bring great fortune... or terrible misfortune.",
+    "left_text": "Drink the potion",
+    "right_text": "Politely refuse",
+    "left_effect":  { "gold": 20, "knights": -10, "peasants": -5, "influence": 5 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": 5, "influence": 0 }
+  },
+  {
+    "character": "🐀 The Dungeon Keeper",
+    "description": "The dungeon is overflowing with prisoners! Shall we release some or put them to work?",
+    "left_text": "Release them",
+    "right_text": "Put them to work",
+    "left_effect":  { "gold": 0, "knights": -5, "peasants": 10, "influence": 5 },
+    "right_effect": { "gold": 10, "knights": 5, "peasants": -10, "influence": -5 }
+  },
+  {
+    "character": "🍺 The Tavern Owner",
+    "description": "My Lord, the knights have been brawling in my tavern every night! Perhaps a curfew is in order?",
+    "left_text": "Impose a curfew",
+    "right_text": "Let them blow off steam",
+    "left_effect":  { "gold": 0, "knights": -10, "peasants": 10, "influence": 5 },
+    "right_effect": { "gold": -5, "knights": 5, "peasants": -5, "influence": 0 }
+  },
+  {
+    "character": "🦅 The Royal Falconer",
+    "description": "A magnificent eagle has nested in the castle tower. It's destroying the masonry, but it's a powerful symbol.",
+    "left_text": "Keep the eagle",
+    "right_text": "Shoo it away",
+    "left_effect":  { "gold": -5, "knights": 5, "peasants": 0, "influence": 10 },
+    "right_effect": { "gold": 5, "knights": -5, "peasants": 5, "influence": -5 }
+  },
+  {
+    "character": "👻 A Terrified Guard",
+    "description": "The castle is haunted, my Lord! The guards refuse to patrol the east wing at night!",
+    "left_text": "Investigate yourself",
+    "right_text": "Hire an exorcist",
+    "left_effect":  { "gold": 0, "knights": 10, "peasants": 0, "influence": 10 },
+    "right_effect": { "gold": -10, "knights": 5, "peasants": 5, "influence": 0 }
+  },
+  {
+    "character": "🎪 A Traveling Circus",
+    "description": "A circus troupe begs to perform in the castle courtyard. The peasants would love it, but the noise...",
+    "left_text": "Welcome them in",
+    "right_text": "Send them away",
+    "left_effect":  { "gold": 5, "knights": -5, "peasants": 15, "influence": 0 },
+    "right_effect": { "gold": 0, "knights": 5, "peasants": -10, "influence": 5 }
+  },
+  {
+    "character": "🏴‍☠️ A Pirate Captain",
+    "description": "I've run aground near your coast with a hold full of treasure. Protection for a share of the loot?",
+    "left_text": "Strike a deal",
+    "right_text": "Arrest the pirate",
+    "left_effect":  { "gold": 15, "knights": -5, "peasants": -5, "influence": -10 },
+    "right_effect": { "gold": -5, "knights": 10, "peasants": 5, "influence": 5 }
+  },
+  {
+    "character": "📚 The Castle Librarian",
+    "description": "I've discovered ancient texts that could advance our knowledge, but they're written in a forbidden tongue.",
+    "left_text": "Study the texts",
+    "right_text": "Burn them to be safe",
+    "left_effect":  { "gold": 0, "knights": 0, "peasants": -5, "influence": 15 },
+    "right_effect": { "gold": 0, "knights": 5, "peasants": 5, "influence": -10 }
+  },
+  {
+    "character": "🐴 The Stable Master",
+    "description": "A rival lord offers to sell us his prized warhorses. It's a suspiciously good price.",
+    "left_text": "Buy the horses",
+    "right_text": "It's a trap — decline",
+    "left_effect":  { "gold": -10, "knights": 15, "peasants": 0, "influence": -5 },
+    "right_effect": { "gold": 0, "knights": -5, "peasants": 0, "influence": 5 }
+  },
+  {
+    "character": "⏰ A Very Confused Time Traveler",
+    "description": "My Lord! I have come from the future! In my time, your castle is... a car park. Whatever a car park is. I need gold to get back. Please.",
+    "left_text": "Give them gold",
+    "right_text": "Throw them in the dungeon",
+    "left_effect":  { "gold": -10, "knights": 0, "peasants": 5, "influence": 5 },
+    "right_effect": { "gold": 0, "knights": 5, "peasants": -5, "influence": -5 }
+  },
+  {
+    "character": "🍞 The Royal Baker",
+    "description": "Sire! The International Bread Championship is next month. I must go! The honor of our castle's crust depends on it. Fund my journey?",
+    "left_text": "Fund the championship",
+    "right_text": "Bread is bread",
+    "left_effect":  { "gold": -8, "knights": 0, "peasants": 10, "influence": 5 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": -5, "influence": 0 }
+  },
+  {
+    "character": "🐝 The Frantic Beekeeper",
+    "description": "The bees have unionized, my Lord! They're demanding shorter hours and access to rarer flowers. They stung the tax collector twice.",
+    "left_text": "Negotiate with the bees",
+    "right_text": "Smoke them out",
+    "left_effect":  { "gold": -5, "knights": 0, "peasants": 10, "influence": -5 },
+    "right_effect": { "gold": 5, "knights": -5, "peasants": 0, "influence": -5 }
+  },
+  {
+    "character": "🐉 A Surprisingly Small Dragon",
+    "description": "A tiny dragon has nested in the pantry. It breathes very small fire and has eaten seventeen loaves of bread. It seems lonely.",
+    "left_text": "Adopt it as a mascot",
+    "right_text": "Relocate it firmly",
+    "left_effect":  { "gold": -5, "knights": 5, "peasants": 5, "influence": 5 },
+    "right_effect": { "gold": 5, "knights": -5, "peasants": -5, "influence": 0 }
+  },
+  {
+    "character": "📜 The Conspiracy Theorist Scribe",
+    "description": "My Lord, I've discovered the TRUTH. The peasants aren't paying taxes — they're building something underground. I have seventeen scrolls of evidence.",
+    "left_text": "Launch an investigation",
+    "right_text": "Confiscate his quills",
+    "left_effect":  { "gold": -10, "knights": 5, "peasants": -10, "influence": 0 },
+    "right_effect": { "gold": 5, "knights": 0, "peasants": 5, "influence": -5 }
+  },
+  {
+    "character": "🪄 The Overly Ambitious Alchemist",
+    "description": "Sire, I have turned the east wing floor into cheese. The good news: it is an excellent cheese. The knights have been eating it directly off the flagstones.",
+    "left_text": "Order more cheese",
+    "right_text": "Fix the floor immediately",
+    "left_effect":  { "gold": -5, "knights": 5, "peasants": 5, "influence": -10 },
+    "right_effect": { "gold": -10, "knights": -5, "peasants": 0, "influence": 5 }
+  },
+  {
+    "character": "🎨 The Enthusiastic Court Painter",
+    "description": "My Lord! I propose a mural. Fifty feet wide. Your face, heroically posed, visible from the neighboring kingdom. It will inspire awe and mild terror.",
+    "left_text": "Commission the mural",
+    "right_text": "A modest portrait instead",
+    "left_effect":  { "gold": -15, "knights": 0, "peasants": 5, "influence": 15 },
+    "right_effect": { "gold": -5, "knights": 0, "peasants": 0, "influence": 5 }
+  },
+  {
+    "character": "🗡️ The Retired Knight",
+    "description": "My Lord, I wish to open a school for noble combat. I'll train the next generation of knights — for a modest fee and a comfortable building.",
+    "left_text": "Fund the school",
+    "right_text": "We have enough knights",
+    "left_effect":  { "gold": -10, "knights": 15, "peasants": 0, "influence": 5 },
+    "right_effect": { "gold": 5, "knights": -5, "peasants": 0, "influence": 0 }
+  },
+  {
+    "character": "🦷 The Kingdom's Only Dentist",
+    "description": "My Lord, I demand a pay raise, a nicer office, and that knights stop paying with chickens. I am the ONLY dentist for forty leagues.",
+    "left_text": "Meet his demands",
+    "right_text": "Chickens are valid currency",
+    "left_effect":  { "gold": -10, "knights": 5, "peasants": 5, "influence": 5 },
+    "right_effect": { "gold": 5, "knights": -5, "peasants": -5, "influence": -5 }
+  },
+  {
+    "character": "🎭 A Suspiciously Polite Bandit",
+    "description": "Good day, Lord! I shan't rob you today. Instead, I propose a tax on the OTHER bandits. Fifty percent to me, fifty percent to you. Very legitimate.",
+    "left_text": "Accept this arrangement",
+    "right_text": "You're still a bandit",
+    "left_effect":  { "gold": 10, "knights": -5, "peasants": 0, "influence": -10 },
+    "right_effect": { "gold": -5, "knights": 10, "peasants": 5, "influence": 5 }
+  },
+  {
+    "character": "🌕 The Royal Astronomer",
+    "description": "My Lord, a comet passes overhead in a fortnight. The peasants believe it is an omen. We could declare it a divine blessing, or explain the science.",
+    "left_text": "Declare it a blessing",
+    "right_text": "Explain it scientifically",
+    "left_effect":  { "gold": 5, "knights": 0, "peasants": 10, "influence": 10 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": -5, "influence": 5 }
+  },
+  {
+    "character": "📚 The Castle Librarian (Urgent)",
+    "description": "My Lord, there is a cow in the library. It has been there for three days. It appears to be reading property law. I am not equipped for this.",
+    "left_text": "Let it finish reading",
+    "right_text": "Remove the cow at once",
+    "left_effect":  { "gold": 0, "knights": -5, "peasants": 10, "influence": 5 },
+    "right_effect": { "gold": 0, "knights": 5, "peasants": -5, "influence": -5 }
+  },
+  {
+    "character": "📯 A Herald with Awkward News",
+    "description": "My Lord! A neighboring king has declared your castle 'quaint.' Not threatening — just quaint. Your knights are furious. Your peasants are amused.",
+    "left_text": "Demand a formal apology",
+    "right_text": "Embrace the quaintness",
+    "left_effect":  { "gold": -5, "knights": 10, "peasants": -5, "influence": 5 },
+    "right_effect": { "gold": 10, "knights": -10, "peasants": 10, "influence": -5 }
+  },
+  {
+    "character": "🧹 The Head of Castle Maintenance",
+    "description": "The portcullis is stuck open, the moat has dried up, and the drawbridge now plays a jaunty tune when crossed. Repairs will be extensive.",
+    "left_text": "Fund full repairs",
+    "right_text": "It's charming, leave it",
+    "left_effect":  { "gold": -15, "knights": 5, "peasants": 0, "influence": 5 },
+    "right_effect": { "gold": 5, "knights": -5, "peasants": 5, "influence": -10 }
+  },
+  {
+    "character": "🧑‍🍳 The Disgruntled Royal Chef",
+    "description": "I QUIT. Unless you source me genuine Dalmatian truffles, a silver pot, and stop letting the knights eat directly from the cauldrons.",
+    "left_text": "Meet his demands",
+    "right_text": "Let him quit",
+    "left_effect":  { "gold": -15, "knights": -5, "peasants": 5, "influence": 0 },
+    "right_effect": { "gold": 5, "knights": 0, "peasants": -10, "influence": -5 }
+  },
+  {
+    "character": "🌧️ The Royal Weather Sage",
+    "description": "My Lord, I predict a brutal winter. We could stockpile grain and firewood now at great cost, or trust to fate and peasant hardiness.",
+    "left_text": "Stockpile for winter",
+    "right_text": "Peasants are hardy folk",
+    "left_effect":  { "gold": -15, "knights": 0, "peasants": 10, "influence": 5 },
+    "right_effect": { "gold": 5, "knights": 0, "peasants": -10, "influence": 0 }
+  },
+  {
+    "character": "🐺 A Very Nervous Shepherd",
+    "description": "My Lord, the wolves have been unusually organized lately. They held a meeting. Three of them were taking notes. I am quite worried about this.",
+    "left_text": "Investigate at once",
+    "right_text": "Wolves don't take notes",
+    "left_effect":  { "gold": -5, "knights": -10, "peasants": 10, "influence": 0 },
+    "right_effect": { "gold": 0, "knights": 5, "peasants": -10, "influence": -5 }
+  },
+  {
+    "character": "💌 A Love-Struck Noble",
+    "description": "My Lord, I wish to host a grand ball to woo Lady Ferncastle of the South. She has three armies and a very large cheese empire. Help me impress her.",
+    "left_text": "Fund the grand ball",
+    "right_text": "Handle your own romance",
+    "left_effect":  { "gold": -10, "knights": 5, "peasants": 5, "influence": 10 },
+    "right_effect": { "gold": 5, "knights": -5, "peasants": 0, "influence": -5 }
+  },
+  {
+    "character": "⚗️ The Very Excited Inventor",
+    "description": "My Lord! I have invented a machine that turns turnips into gold! Well, turnip-colored rocks. But the principle is entirely sound. I need funding.",
+    "left_text": "Fund the research",
+    "right_text": "Turnips are not gold",
+    "left_effect":  { "gold": -10, "knights": 0, "peasants": -5, "influence": 5 },
+    "right_effect": { "gold": 5, "knights": 0, "peasants": 10, "influence": 0 }
+  },
+  {
+    "character": "🏹 The Tournament Champion",
+    "description": "I have won every tournament in the realm, my Lord. Every single one. I am now somewhat bored and seeking a new challenge. Perhaps you could employ me?",
+    "left_text": "Make them Guard Captain",
+    "right_text": "Point them at a dragon",
+    "left_effect":  { "gold": -10, "knights": 15, "peasants": 0, "influence": 5 },
+    "right_effect": { "gold": 5, "knights": -10, "peasants": 5, "influence": 10 }
+  },
+  {
+    "character": "⚓ A Viking Warlord",
+    "description": "Longships on the horizon, my Lord! A Norse warlord demands tribute or he will burn every village within ten leagues. His axe is very large.",
+    "left_text": "Deploy the knights",
+    "right_text": "Pay the tribute",
+    "left_effect":  { "gold": -10, "knights": -15, "peasants": 5, "influence": 20 },
+    "right_effect": { "gold": -25, "knights": 5, "peasants": 10, "influence": -15 }
+  },
+  {
+    "character": "💀 The Castle Physician",
+    "description": "My Lord, the sweating sickness has returned to the lower town. Forty are afflicted and it spreads fast. I need authority and resources immediately.",
+    "left_text": "Enforce quarantine",
+    "right_text": "Pray and hope",
+    "left_effect":  { "gold": -15, "knights": -10, "peasants": 5, "influence": 10 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": -25, "influence": -10 }
+  },
+  {
+    "character": "🏰 A Spy in the Shadows",
+    "description": "My Lord, we've caught a spy in the castle. They work for a rival lord and have been here for months. They know everything. What is your pleasure?",
+    "left_text": "Hold a public trial",
+    "right_text": "Quietly exile them",
+    "left_effect":  { "gold": -5, "knights": 5, "peasants": -10, "influence": -15 },
+    "right_effect": { "gold": -5, "knights": 0, "peasants": 5, "influence": 10 }
+  },
+  {
+    "character": "🔥 The Captain of the Watch",
+    "description": "My Lord! Fire in the village! Half the homes are already gone. People are homeless and furious. We need coin, lumber, and strong leadership now.",
+    "left_text": "Fund the rebuilding",
+    "right_text": "They'll rebuild themselves",
+    "left_effect":  { "gold": -20, "knights": 0, "peasants": 15, "influence": 10 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": -20, "influence": -15 }
+  },
+  {
+    "character": "⚖️ The Pope's Emissary",
+    "description": "The Holy Father demands a tithe of twenty percent of all treasury holdings, my Lord. Refusal risks excommunication. He seems quite serious about it.",
+    "left_text": "Pay the full tithe",
+    "right_text": "Send him home empty",
+    "left_effect":  { "gold": -20, "knights": 0, "peasants": 5, "influence": 20 },
+    "right_effect": { "gold": 0, "knights": -5, "peasants": -5, "influence": -25 }
+  },
+  {
+    "character": "🌾 The Head of the Grain Guild",
+    "description": "The harvest has failed catastrophically. Grain stores will last six weeks. The guild demands emergency powers to ration what remains. Do you agree?",
+    "left_text": "Open the granary",
+    "right_text": "Ration strictly",
+    "left_effect":  { "gold": -20, "knights": 0, "peasants": 20, "influence": 5 },
+    "right_effect": { "gold": -5, "knights": 5, "peasants": -20, "influence": -10 }
+  },
+  {
+    "character": "⚔️ The Knight Commander (Grave)",
+    "description": "Fifty knights deserted last night, my Lord. Took their horses, their armor, and the garrison's ale. They left a note. It says only: 'Enough.'",
+    "left_text": "Hunt them down",
+    "right_text": "Offer full amnesty",
+    "left_effect":  { "gold": -10, "knights": -15, "peasants": 0, "influence": 5 },
+    "right_effect": { "gold": -10, "knights": 5, "peasants": 5, "influence": -15 }
+  },
+  {
+    "character": "💰 The Mercenary Captain",
+    "description": "My Lord, my company of three hundred swords has not been paid in four months. We will continue to defend you — once we receive every coin owed plus interest.",
+    "left_text": "Pay in full immediately",
+    "right_text": "Negotiate a lower sum",
+    "left_effect":  { "gold": -25, "knights": 20, "peasants": 0, "influence": 5 },
+    "right_effect": { "gold": -10, "knights": -15, "peasants": 0, "influence": -10 }
+  },
+  {
+    "character": "👑 A Pretender to the Throne",
+    "description": "A stranger claims to be the true heir to your lands, bearing an old royal seal. The peasants are listening. Your knights are watching you closely.",
+    "left_text": "Execute the pretender",
+    "right_text": "Prove your legitimacy",
+    "left_effect":  { "gold": 0, "knights": 10, "peasants": -20, "influence": -10 },
+    "right_effect": { "gold": -20, "knights": 0, "peasants": 10, "influence": 20 }
+  },
+  {
+    "character": "🧙 The Royal Sorcerer",
+    "description": "My Lord, a cursed artifact has been unearthed beneath the chapel. Three servants have gone mad. I can contain it — but the ritual requires sacrifice.",
+    "left_text": "Authorize the ritual",
+    "right_text": "Seal the chapel forever",
+    "left_effect":  { "gold": -15, "knights": -5, "peasants": -10, "influence": 15 },
+    "right_effect": { "gold": -5, "knights": 10, "peasants": -5, "influence": -10 }
+  },
+  {
+    "character": "🌩️ The Castle Engineer",
+    "description": "An earthquake cracked the castle's eastern foundation, my Lord. It will collapse within a year without full repairs. The cost will be staggering.",
+    "left_text": "Repair immediately",
+    "right_text": "Patch it and pray",
+    "left_effect":  { "gold": -25, "knights": 0, "peasants": 5, "influence": 10 },
+    "right_effect": { "gold": -5, "knights": -5, "peasants": -10, "influence": -5 }
+  },
+  {
+    "character": "🎺 The Tournament Herald",
+    "description": "My Lord, we have the chance to host the grandest tournament in a generation. Lords from across the realm would attend. The cost would be enormous.",
+    "left_text": "Host it lavishly",
+    "right_text": "Host it modestly",
+    "left_effect":  { "gold": -25, "knights": 10, "peasants": 15, "influence": 25 },
+    "right_effect": { "gold": -10, "knights": 5, "peasants": 5, "influence": 5 }
+  },
+  {
+    "character": "🔮 A Street Prophet",
+    "description": "A wild-eyed prophet in the market square declares your bloodline cursed. The peasants are frightened. The prophecy is written on forty walls already.",
+    "left_text": "Arrest the prophet",
+    "right_text": "Hire a counter-prophet",
+    "left_effect":  { "gold": 0, "knights": 5, "peasants": -15, "influence": -10 },
+    "right_effect": { "gold": -15, "knights": 0, "peasants": 5, "influence": 10 }
+  },
+  {
+    "character": "🍷 The Royal Sommelier",
+    "description": "Catastrophe, my Lord! The entire wine cellar has been emptied — someone drank it all. All twelve hundred barrels. The knights look suspiciously content.",
+    "left_text": "Restock at great expense",
+    "right_text": "Switch to ale",
+    "left_effect":  { "gold": -20, "knights": 5, "peasants": 5, "influence": 10 },
+    "right_effect": { "gold": -5, "knights": -15, "peasants": 10, "influence": -5 }
+  },
+  {
+    "character": "🐀 A Plague of Rats",
+    "description": "Rats have infested every grain store in the castle, my Lord. The Pied Piper offers his services, but his price is whatever he asks at journey's end.",
+    "left_text": "Hire the Pied Piper",
+    "right_text": "Set the cats on them",
+    "left_effect":  { "gold": -20, "knights": 0, "peasants": 15, "influence": 5 },
+    "right_effect": { "gold": 0, "knights": -5, "peasants": -15, "influence": 0 }
+  },
+  {
+    "character": "🏴 The Rebel Baron",
+    "description": "Lord Craven of the North refuses to pay taxes and has raised his own banner. He controls three villages. Make an example of him or sue for peace?",
+    "left_text": "Crush the rebellion",
+    "right_text": "Negotiate a settlement",
+    "left_effect":  { "gold": -15, "knights": -10, "peasants": 5, "influence": 20 },
+    "right_effect": { "gold": -5, "knights": 5, "peasants": 5, "influence": -15 }
+  },
+  {
+    "character": "🌊 The Harbour Master",
+    "description": "A great storm has destroyed our docks and sunk two merchant vessels. Trade will be crippled until we rebuild. The merchants are howling for compensation.",
+    "left_text": "Rebuild and compensate",
+    "right_text": "Rebuild only the docks",
+    "left_effect":  { "gold": -25, "knights": 0, "peasants": 5, "influence": 15 },
+    "right_effect": { "gold": -10, "knights": 0, "peasants": -10, "influence": 5 }
+  },
+  {
+    "character": "⛓️ The Dungeon Warden",
+    "description": "My Lord, a notorious prisoner has escaped the dungeon. He was imprisoned for treason and knows the castle's every secret passage. He has a head start.",
+    "left_text": "Mobilize all knights",
+    "right_text": "Quietly seal the passages",
+    "left_effect":  { "gold": -10, "knights": -10, "peasants": 5, "influence": 10 },
+    "right_effect": { "gold": -5, "knights": 5, "peasants": -5, "influence": -15 }
+  },
+  {
+    "character": "🌑 The Court Astrologer",
+    "description": "The stars align in a configuration seen once every century, my Lord. It portends either great victory or absolute ruin. I cannot tell which. I'm sorry.",
+    "left_text": "Act boldly and expand",
+    "right_text": "Batten down the hatches",
+    "left_effect":  { "gold": -15, "knights": 15, "peasants": -10, "influence": 20 },
+    "right_effect": { "gold": 10, "knights": -10, "peasants": 10, "influence": -15 }
+  },
+  {
+    "character": "🗺️ An Exhausted Messenger",
+    "description": "My Lord — a neighboring kingdom collapsed overnight. Their gold, their knights, their lands are up for grabs. Every lord in the realm is already marching.",
+    "left_text": "March immediately",
+    "right_text": "Fortify and wait",
+    "left_effect":  { "gold": 20, "knights": -20, "peasants": -10, "influence": 15 },
+    "right_effect": { "gold": -10, "knights": 10, "peasants": 5, "influence": -10 }
+  },
+  {
+    "character": "🎲 Lord Pemberton the Gambler",
+    "description": "Lord Pemberton slaps three chests of gold on the table and grins. 'Double or nothing, neighbour. One roll of the dice. Unless you're frightened?'",
+    "left_text": "Accept the wager",
+    "right_text": "Decline gracefully",
+    "left_gamble": true,
+    "left_effect":  { "gold": 30, "knights": 0, "peasants": 0, "influence": 10 },
+    "left_alt":     { "gold": -25, "knights": 0, "peasants": 0, "influence": -10 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": 0, "influence": -5 }
+  },
+  {
+    "character": "🧙‍♀️ The Bog Witch",
+    "description": "She thrusts a bubbling vial at you. 'Drink it, dearie. Could fix everything wrong with this sad little kingdom. Or not. The newts were past their best.'",
+    "left_text": "Drink it",
+    "right_text": "Politely decline",
+    "left_gamble": true,
+    "left_effect":  { "gold": 15, "knights": 10, "peasants": 10, "influence": 10 },
+    "left_alt":     { "gold": -10, "knights": -10, "peasants": -15, "influence": -10 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": 0, "influence": 0 }
+  },
+  {
+    "character": "📦 The Dungeon Excavation Crew",
+    "description": "Workers dug up a chest sealed with strange runes and an unfamiliar crest. It hums faintly. It could be treasure. It could be the other thing. Hard to say.",
+    "left_text": "Open the chest",
+    "right_text": "Bury it again",
+    "left_gamble": true,
+    "left_effect":  { "gold": 25, "knights": 5, "peasants": 0, "influence": 10 },
+    "left_alt":     { "gold": -10, "knights": -10, "peasants": -10, "influence": -5 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": 5, "influence": -5 }
+  },
+  {
+    "character": "🔮 Madame Zelara the Oracle",
+    "description": "The most famous oracle in the realm arrives at your gate. She was right about the last king's death. She has been wrong about everything since. She charges either way.",
+    "left_text": "Pay for a reading",
+    "right_text": "Send her away",
+    "left_gamble": true,
+    "left_effect":  { "gold": 15, "knights": 0, "peasants": 10, "influence": 20 },
+    "left_alt":     { "gold": -15, "knights": 0, "peasants": -5, "influence": -15 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": 0, "influence": -5 }
+  },
+  {
+    "character": "🌊 The Salvage Captain",
+    "description": "A ship wrecked on your coast carrying unknown cargo. The crew is gone. It could be silks and spices. The harbour master notes the crew may have fled something.",
+    "left_text": "Claim the salvage",
+    "right_text": "Leave the wreck alone",
+    "left_gamble": true,
+    "left_effect":  { "gold": 20, "knights": 0, "peasants": 10, "influence": 5 },
+    "left_alt":     { "gold": -5, "knights": -10, "peasants": -15, "influence": -5 },
+    "right_effect": { "gold": 0, "knights": 5, "peasants": 0, "influence": 5 }
+  },
+  {
+    "character": "🃏 The Wandering Card Sharp",
+    "description": "A smooth-talking stranger proposes a single hand of cards. Your entire tax haul against his wagon of exotic goods. He shuffles very, very quickly.",
+    "left_text": "Play the hand",
+    "right_text": "Have him escorted out",
+    "left_gamble": true,
+    "left_effect":  { "gold": 20, "knights": 0, "peasants": 5, "influence": 5 },
+    "left_alt":     { "gold": -20, "knights": 0, "peasants": -5, "influence": -10 },
+    "right_effect": { "gold": 5, "knights": 5, "peasants": 0, "influence": 0 }
+  },
+  {
+    "character": "⚡ The Lightning Rod Inventor",
+    "description": "An inventor wants to mount an experimental 'electrical accumulator' on the tallest tower. Could harness storm power for the kingdom. Could also explode.",
+    "left_text": "Mount it on the tower",
+    "right_text": "Absolutely not",
+    "left_gamble": true,
+    "left_effect":  { "gold": 15, "knights": 0, "peasants": 15, "influence": 15 },
+    "left_alt":     { "gold": -20, "knights": -15, "peasants": -10, "influence": -10 },
+    "right_effect": { "gold": 0, "knights": 0, "peasants": 5, "influence": 0 }
+  }
+]
